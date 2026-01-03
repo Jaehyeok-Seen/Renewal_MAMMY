@@ -33,10 +33,13 @@
 - 커뮤니티 (정보 공유/공감)
 
 ## 6. 기술 스택
-- Frontend: Vite + React (JavaScript)
-- UI: shadcn/ui
-- 상태 관리: (추후 결정)
-=====================================
+- **Frontend**: Vite + React (JavaScript)
+- **UI**: shadcn/ui
+- **상태 관리**: (추후 결정)
+
+## 7. 프로젝트 구조
+
+```
 src/
 ├── app/                # 라우팅 / 앱 엔트리
 │   ├── App.jsx
@@ -77,3 +80,14 @@ src/
 ├── styles/
 ├── main.jsx
 └── index.css
+```
+
+## 8. 문서
+자세한 기획 문서는 `/docs` 폴더를 참고하세요:
+- `01_vision.md` - 프로젝트 비전
+- `02_target_user.md` - 타겟 사용자 정의
+- `03_problem_definition.md` - 문제 정의
+- `04_mvp_scope.md` - MVP 범위
+- `05_feature_spec.md` - 기능 명세
+- `06_home_and_report.md` - 홈 & 리포트 설계
+- `07_future_vision.md` - 미래 비전
