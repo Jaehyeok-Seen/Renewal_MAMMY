@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import Section from './Section'
 
 function PendingSection({ items }) {
     const [selectedIds, setSelectedIds] = useState([]);
@@ -17,22 +18,19 @@ function PendingSection({ items }) {
     const selectedTypes = selectedItems.map((item) => item.type);
 
     return (
-        <section>
+        <Section title="지금 확인 필요한거">
             <p>selectedTypes: {JSON.stringify(selectedTypes)}</p>
 
             {selectedTypes.includes("CLAIM") && (
-                <p>👉 보험 청구 준비하기</p>
+                <button onClick={() => console.log("👉 보험 청구 준비로 이동!")}>👉 보험 청구 준비하기</button>
             )}
-
             {selectedTypes.includes("MEDICATION") && (
-                <p>👉 복약 체크하러 가기</p>
+                <button onClick={() => console.log("👉 복약 체크하러 가기")}>👉 복약 체크하러 가기</button>
             )}
 
             {selectedTypes.includes("DOCUMENT") && (
-                <p>👉 문서 정리하기</p>
+                <button onClick={() => console.log("👉 문서 정리하기")}>👉 문서 정리하기</button>
             )}
-
-            <h2>지금 확인 필요한거</h2>
             <p>선택된 항목 ids: {selectedIds.length > 0 ?
                 selectedIds.map(id => `${id}번`).join(', ') :
                 "아무것도 선택되지 않음"}</p>
@@ -51,7 +49,7 @@ function PendingSection({ items }) {
                     ))
                 )}
             </ul>
-        </section>
+        </Section>
     );
 }
 export default PendingSection;

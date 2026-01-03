@@ -1,4 +1,6 @@
 import PendingSection from "./PendingSection"
+import Section from "./Section"
+import HomeHeader from "./HomeHeader"
 
 const pendingItems = [
     {
@@ -21,17 +23,17 @@ const pendingItems = [
 function Home() {
     return (
         <div>
-            <h1>Home 홈화면</h1>
+            <HomeHeader />
 
             <PendingSection items={pendingItems} />
 
-            <section>
-                <h2>최근 기록</h2>
-            </section>
+            <Section title="최근 기록">
+                <p>여기에 최근 병원/문서 기록이 들어갈 예정</p>
+            </Section>
 
-            <section>
-                <h2>요즘 많이 보는 이야기</h2>
-            </section>
+            <Section title="요즘 많이 보는 이야기">
+                <p>여기에 최근 병원/문서 기록이 들어갈 예정</p>
+            </Section>
         </div>
     );
 }
