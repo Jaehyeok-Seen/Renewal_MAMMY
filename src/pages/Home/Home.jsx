@@ -4,14 +4,17 @@ const pendingItems = [
     {
         id: 1,
         text: "복약이 완료되지 않은 기록 1건",
+        type: "MEDICATION"
     },
     {
         id: 2,
         text: "보험 청구 안 한 의료비 2건",
+        type: "CLAIM"
     },
     {
         id: 3,
         text: "정리되지 않은 병원 문서 1건",
+        type: "DOCUMENT"
     },
 ];
 
